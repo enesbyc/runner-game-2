@@ -145,11 +145,6 @@ crashlytics-build.properties
 /[Aa]ssets/TextMesh Pro.meta
 /[Aa]ssets/URP_FILES.meta
 
-# Ignore large texture folders
-/[Aa]ssets/[Pp]refabs/[Gg]round-2K/
-/[Aa]ssets/[Pp]refabs/[Mm]aterials/[Tt]extures/*.png
-/[Aa]ssets/[Pp]refabs/[Mm]aterials/[Tt]extures/*.jpg
-
 # Keep these (your own work):
 # /Assets/Scripts/
 # /Assets/Scenes/
