@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Obstacle
+  - Gold_text
+  - Bridge
+  - Food
+  - Metal
+  - Glass
+  - Porcelain
+  - Bone
+  - Wood
+  - Sea
+  - Land
+  - Land-Bridge
+  - Sea-Fence
+  - Land-Fence
+  - Fence-Bridge
+  - Way-Land-Bridge
+  - Way-Land-Garbage
+  - Way-Wood-Garbage
+  - Ground-Land
+  - Ground-Wood
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Top
+  - Bottom
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Top
+    uniqueID: 1895834345
+    locked: 0
+  - name: Bottom
+    uniqueID: 4241116759
+    locked: 0
